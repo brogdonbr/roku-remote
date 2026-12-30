@@ -18,6 +18,14 @@ Room switch: middle leg to A0, one end to 3V3 (basement), the other to G (family
 
 The firmware also reads a fourth row on D6. It's optional: a button joining D6 and D7 opens Plex.
 
+### Front: where the buttons go
+
+![Front of the button board, showing where each button goes](roku-remote-perfboard-front-v2.png)
+
+### Back: the wires
+
+This is the solder side, so left and right are swapped.
+
 ![Back of the button board, showing every wire](roku-remote-perfboard-back-v2.png)
 
 ## Set up
