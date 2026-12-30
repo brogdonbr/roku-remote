@@ -1,0 +1,9 @@
+# Only the files listed here go to GitHub. secrets.h (Wi-Fi password) must NEVER be added.
+/*
+!/.gitignore
+!/README.md
+!/roku-remote-perfboard-back-v2.png
+!/roku_remote/
+/roku_remote/*
+!/roku_remote/roku_remote.ino
+!/roku_remote/secrets.h.example
